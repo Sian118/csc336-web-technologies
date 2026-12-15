@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Email Check</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 400px; margin: 60px auto; }
+    input { width: 100%; padding: 10px; font-size: 16px; box-sizing: border-box; border: 2px solid gray; }
+    #message { margin-top: 10px; font-size: 16px; }
+  </style>
+</head>
+<body>
+  <h1>Email Check</h1>
+  <input type="text" id="email" placeholder="Enter your email">
+  <p id="message"></p>
+
+  <script>
+    const email = document.getElementById("email");
+    const message = document.getElementById("message");
+
+    function checkEmail() {
+      const value = email.value.trim();
+
+      if (value === "") {
+        message.textContent = "";
+        email.style.borderColor = "gray";
+        return;
+      }
+
+      if (/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)) {
+        message.textContent = "✔ Valid email";
+        message.style.color = "green";
+        email.style.borderColor = "green";
+      } else {
+        message.textContent = "✖ Enter a valid email, like name@example.com";
+        message.style.color = "red";
+        email.style.borderColor = "red";
+      }
+    }
+
+    email.addEventListener("input", checkEmail);
+  </script>
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Live Search</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 400px; margin: 60px auto; }
+    input { width: 100%; padding: 10px; font-size: 16px; box-sizing: border-box; }
+    li { padding: 6px 0; }
+  </style>
+</head>
+<body>
+  <h1>Live Search</h1>
+  <input type="text" id="search" placeholder="Type a product name">
+  <ul id="list"></ul>
+
+  <script>
+    const products = [
+      "Ceramic Mug", "Silver Ring", "Soy Candle", "Woven Basket", "Leather Wallet",
+      "Wall Art Print", "Knit Scarf", "Wooden Tray", "Glass Vase", "Wool Blanket"
+    ];
+    const search = document.getElementById("search");
+    const list = document.getElementById("list");
+
+    function showList() {
+      const text = search.value.toLowerCase();
+      const matches = products.filter(function (name) {
+        return name.toLowerCase().includes(text);
+      });
+
+      if (matches.length === 0) {
+        list.innerHTML = "<li>No products found</li>";
+        return;
+      }
+
+      list.innerHTML = matches.map(function (name) {
+        return "<li>" + name + "</li>";
+      }).join("");
+    }
+
+    search.addEventListener("input", showList);
+    showList();
+  </script>
+</body>
+</html>
