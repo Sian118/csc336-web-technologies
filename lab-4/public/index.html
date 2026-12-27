@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products</title>
+  <style>
+    body { font-family: Arial, sans-serif; max-width: 500px; margin: 60px auto; }
+    li { padding: 8px 0; border-bottom: 1px solid lightgray; }
+  </style>
+</head>
+<body>
+  <h1>Products</h1>
+  <ul id="list"></ul>
+
+  <script>
+    const list = document.getElementById("list");
+
+    fetch("/api/products")
+      .then(function (response) {
+        return response.json();
+      })
+      .then(function (products) {
+        list.innerHTML = products.map(function (p) {
+          return "<li>" + p.name + " - $" + p.price.toFixed(2) + "</li>";
+        }).join("");
+      })
+      .catch(function () {
+        list.innerHTML = "<li>Products could not be loaded.</li>";
+      });
+  </script>
+</body>
+</html>
