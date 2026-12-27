@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Ceramic Mug",
+    "price": 18.0,
+    "image": "https://picsum.photos/400/400?random=1",
+    "description": "A hand-thrown ceramic mug with a smooth glaze. It holds 12 oz and is safe for the microwave and dishwasher."
+  },
+  {
+    "name": "Silver Ring",
+    "price": 32.0,
+    "image": "https://picsum.photos/400/400?random=2",
+    "description": "A simple handmade ring in polished sterling silver, made to last for years."
+  },
+  {
+    "name": "Soy Candle",
+    "price": 14.5,
+    "image": "https://picsum.photos/400/400?random=3",
+    "description": "A hand-poured soy candle with a soft vanilla scent and a cotton wick."
+  },
+  {
+    "name": "Woven Basket",
+    "price": 27.0,
+    "image": "https://picsum.photos/400/400?random=4",
+    "description": "A sturdy basket woven by hand from natural fibres, great for storage."
+  },
+  {
+    "name": "Leather Wallet",
+    "price": 45.0,
+    "image": "https://picsum.photos/400/400?random=5",
+    "description": "A slim wallet in soft leather with room for cards and cash."
+  },
+  {
+    "name": "Wall Art Print",
+    "price": 22.0,
+    "image": "https://picsum.photos/400/400?random=6",
+    "description": "A hand-drawn art print on thick paper, ready to frame."
+  },
+  {
+    "name": "Knit Scarf",
+    "price": 36.0,
+    "image": "https://picsum.photos/400/400?random=7",
+    "description": "A warm scarf knitted by hand from soft wool yarn."
+  },
+  {
+    "name": "Wooden Tray",
+    "price": 40.0,
+    "image": "https://picsum.photos/400/400?random=8",
+    "description": "A carved wooden tray, perfect for serving or as a table centrepiece."
+  }
+]
